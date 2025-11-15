@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          .container {
+    display: flex;
+    flex-wrap: wrap;       /* allow multiple rows */
+    gap: 15px;             /* space between cards */
+    padding: 20px;
+    justify-content: center;
+    background-color: #f5f5f5;
+  }
+
+  /* Individual post cards */
+  .person {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 300px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  /* Hover effect */
+  .person:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+  }
+
+  /* Title styling */
+  .person h3 {
+    margin-top: 0;
+    font-size: 1.2em;
+    color: #333;
+  }
+
+  /* Body styling */
+  .person .body {
+    font-size: 0.95em;
+    color: #555;
+    margin: 8px 0;
+  }
+
+  /* User ID styling */
+  .person .userid {
+    font-size: 0.85em;
+    color: #888;
+  }
+    </style>
+</head>
+<body>
+    <!-- <button id="btn">Click Me</button>
+    <p id="message"></p> -->
+    <!-- <input type="text" id="search">
+    <button id="btn">search</button>
+    <div class="container"> -->
+        <p id="any"></p>
+    </div>
+    <script src="./js/onclick.js">
+    </script>
+</body>
+</html>

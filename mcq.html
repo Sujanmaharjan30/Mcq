@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mcq Data Set</title>
+    <link rel="stylesheet" href="./css/mcq.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+      <header>
+    <nav>
+      <div class="navbar">
+        <ul>
+          <li>Mcq Set</li>
+          <li>
+            <select class="many" id="multiple">
+            <option value="javascript">JavaScript</option>
+            <option value="html">HTML & CSS</option>
+            <option value="python">Python</option>
+            </select>
+          </li>
+          <li><i class="fa-solid fa-star"></i> Score: <span id="scores">0</span></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="center">
+    <div class="container">
+      <h2 id="question">Loading question...</h2>
+      <div class="options" id="options"></div>
+      <button id="trybtn">Try Again</button>
+      <button id="nextbtn">next button</button>
+      <button  class="back" id="backbtn"><i class="fa-solid fa-arrow-left"></i> back</button>
+      <button id="restartbtn">Start Again</button>
+    </div>
+  </main>
+  <script type="module" src="./js/mcq.js"></script>
+</body>
+</html>
